@@ -15,3 +15,4 @@ greet("Saurabh");
 function subtract(a, b) {
   return a - b;
 }
+// subtract is working
