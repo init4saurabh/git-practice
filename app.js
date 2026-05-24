@@ -1,5 +1,5 @@
 function greet(name) {
-  console.log("Hello, " + name + "!"); // change 1 — comma and exclamation added
+  console.log("Namaste, " + name + "!"); // maintainer ne badla
 }
 
 function add(a, b) {
