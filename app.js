@@ -11,3 +11,7 @@ function multiply(a, b) {
 }
 
 greet("Saurabh");
+
+function subtract(a, b) {
+  return a - b;
+}
