@@ -1,7 +1,6 @@
 function greet(name) {
-  console.log("Namaste, " + name + "!"); // maintainer ne badla
+  console.log("Namaste, " + name + "! Welcome!"); // combined both changes
 }
-
 function add(a, b) {
   return a + b;
 }
